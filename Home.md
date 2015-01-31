@@ -9,3 +9,6 @@ Setting up woocommerce
 - Install Regenerate Thumbnails plugin
 - Go to widgets>primary aside and remove all the widgets. Do the same for the secondary aside
 - Go to appearance>customize>static front page and set 'Shop' as the static front page
+- Go to woocommerce>settings>products and change the shop page display to show subcategories
+- Go to woocommerce>settings>products and scroll down till you get to product image sizes. Remove all the ticks on the right hand side and empty the size input boxes
+- Add two categories and two products and link the two products to the two categories
