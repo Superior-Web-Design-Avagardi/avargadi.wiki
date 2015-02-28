@@ -17,6 +17,7 @@ Setting up woocommerce
 ## Things to be done
 - Change the single product page(which has the review and stuff)
 - Add a theme options section for the footer
+ - Fix update message
 - Change the text of the button on the single product page
 - Change the header on pages other than the home page
 - Finally, tidy up the code
