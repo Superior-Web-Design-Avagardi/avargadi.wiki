@@ -20,4 +20,5 @@ Setting up woocommerce
  - Fix update message
 - Change the text of the button on the single product page
 - Change the header on pages other than the home page
+- Add cart button to header
 - Finally, tidy up the code
